@@ -1,9 +1,9 @@
-* Emmanuel angel marin.
+* Emmanuel angel marin. ---> ADMIN.
 
-* Jose luis contreras marsiglia.
+* Jose luis contreras marsiglia.---> DATA BASE MANAGER.
 
-* David sierra higuita.
+* David sierra higuita.---> DISEÑADOR.
 
-* Abraham Cano.
+* Abraham Cano.---> COORDINADOR.
 
 
