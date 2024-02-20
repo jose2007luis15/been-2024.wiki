@@ -1,1 +1,9 @@
-Welcome to the been-2024 wiki!
+* Emmanuel angel marin.
+
+* Jose luis contreras marsiglia.
+
+* David sierra higuita.
+
+* Abraham Cano.
+
+
