@@ -12,7 +12,7 @@
 ## Productos  u servicios: 
 Bebidas Micheladas: (Segun el Diccionario de americanismos © 2010
 Asociación de Academias de la Lengua Española © Todos los derechos reservados)
-[chile](https://www.asale.org/damer/chile)
+
 Bebida que se prepara con cerveza, jugo de limón,en polvo y algún tipo de salsa; suele servirse en un vaso o tarro con los bordes escarchados de sal.
 
 Es una bebida refrescante.
