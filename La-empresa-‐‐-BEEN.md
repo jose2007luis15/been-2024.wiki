@@ -2,12 +2,9 @@
 
 # estudio de mercado:
 
+##  Misión:la mision de la empresa es ser una empresa reconocida en colombia y que nuestros clientes esten satisfechos  de su compra y su seguridad.
 
-
-
-##  Misión:
-
-##  Vision:
+##  Vision:nuestra vision es ser el mejor exporatdor y vendedor de colombia de micheladas naturales y con alcohol para mayores de 18 años.
 
 ## Productos  u servicios: 
 Bebidas Micheladas: (Segun el Diccionario de americanismos © 2010
