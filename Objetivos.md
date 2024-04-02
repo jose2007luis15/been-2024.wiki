@@ -1,13 +1,12 @@
 # Objetivo General:
-Crear un sitio web que permita comerciarlisar que permita dibulgar en el empremdimiento de been.
+Nuestro objetivo como estudiantes y emprendedores es adquirir conocimiento para un futuro 
+y generar una grata experiencia para nosotros mismos, nuestros clientes y para las personas 
+que nos están ayudando y guiando con nuestro proyecto.
 
+### Objetivos específicos:
 
-### Objetivos especificos:
+1. Mejorar nuestra pagina web para hacerla de una experiencia mas cómoda y grata para el publico. 
 
-* Consultar o investigar
+2. Entregar nuestro producto como algo original y único que genere admiración e intriga hacia nuestro publico.
 
-* Diseñar
-
-* Implementar
-
-* 
+3. Adquirir conocimiento para mejorar nuestro proyecto y así dar una mejor experiencia para nuestro publico.
