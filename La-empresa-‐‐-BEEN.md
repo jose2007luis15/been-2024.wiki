@@ -5,7 +5,7 @@
 
 ### Visión: Nuestra visión es ser el mejor exportador y vendedor de micheladas naturales con alcohol para mayores de 18 años en Colombia.
 
-##Productos y servicios:
+## Productos y servicios:
 # Bebidas Micheladas:
 
 Bebida que se prepara con cerveza, jugo de limón en polvo y algún tipo de salsa; suele servirse en un vaso o tarro con los bordes escarchados de sal.
