@@ -1,0 +1,5 @@
+Todo comenzó en el año 2022, nuestro grupo estaba conformado por Emanuel Angel Marin, Jose Luis Contrera, David Sierra Higuita en ese año. Pensamos en varias ideas para nuestro proyecto de emprendimiento, en ese año pensamos en vender arepas rellenas de queso y nos quedamos con esa idea de proyecto hasta el 2023.
+
+En 2024 ingreso a nuestro equipo un compañero llamado Sergio, y gracias a el decidimos cambiar el rumbo del proyecto hacia una plataforma virtual de comercio electrónico y fue lo que presentamos en ese año.
+
+Este año por cuestiones de estudio decidimos cambiar el rumbo de nuestro proyecto hacia ventas de micheladas de frutos naturales sin alcohol para vender en nuestro colegio, que se pueda comprar por nuestra pagina virtual e innovar en esa bebida para hacerla única. En este año se salió del equipo Sergio y entro Abraham Cano como un líder estadístico e innovador de ideas. 
