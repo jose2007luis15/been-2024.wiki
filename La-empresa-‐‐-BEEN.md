@@ -1,12 +1,12 @@
 
  El emprendimiento: estudio de mercado.
 
- Misión: La misión de la empresa es ser reconocida en Colombia y garantizar la satisfacción de nuestros clientes con sus compras y su seguridad.
+## Misión: La misión de la empresa es ser reconocida en Colombia y garantizar la satisfacción de nuestros clientes con sus compras y su seguridad.
 
-Visión: Nuestra visión es ser el mejor exportador y vendedor de micheladas naturales con alcohol para mayores de 18 años en Colombia.
+## Visión: Nuestra visión es ser el mejor exportador y vendedor de micheladas naturales con alcohol para mayores de 18 años en Colombia.
 
 Productos y servicios:
-## Bebidas Micheladas: (Según el Diccionario de americanismos © 2010 Asociación de Academias de la Lengua Española © Todos los derechos reservados)
+## Bebidas Micheladas:
 
 Bebida que se prepara con cerveza, jugo de limón en polvo y algún tipo de salsa; suele servirse en un vaso o tarro con los bordes escarchados de sal.
 
