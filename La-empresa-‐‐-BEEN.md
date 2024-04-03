@@ -17,5 +17,5 @@ Esta bebida se ve principalmente en las zonas urbanas como las ciudades o barrio
 En el contexto escolar y para los menores de edad, no se puede consumir bebidas alcohólicas de acuerdo con la prohibición del expendio de bebidas embriagantes a menores de edad, en los términos de la Ley 124 de 1994 y el Decreto 120 de 2010 - Gestor Normativo - Función Pública.
 
 
-## logo:
+## Logo:
 ![micheladas](https://github.com/jose2007luis15/been-2024/assets/102819926/97f6e83c-6750-47ca-8a93-ac9bb0f53fed)
