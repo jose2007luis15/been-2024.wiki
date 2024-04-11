@@ -4,10 +4,9 @@ El proyecto BEEN va a permitir:
 de frutos naturales y con el trato que le podremos dar con nuestra pagina web 
 para una experiencia más cómoda y placentera.
 
-2. Lograr una buena recaudación con la venta de nuestro proyecto para poder auto invertir
-en nuestro emprendimiento y así poder expandirnos y lograr mejorar la experiencia tanto
-para nosotros como para nuestro clientes.
+2. Lograr una mejora en nuestro emprendimiento con la venta micheladas a través de la mejora de nuestro producto,
+actualizaciones de nuestra pagina web para una mejor experiencia para nuestro clientes potencializando nuestro emprendimiento
+y el producto que ofrecemos. 
 
-3. Salir adelante con nuestro esfuerzo y sabiduría que adquirimos con el tiempo para mejorar 
-nosotros mismos como personas, como empresa y al mismo tiempo ir mejorando nuestro producto,
-como también la forma de entrega, la mejora de nuestra pagina web y el trato hacia nuestros clientes.
+3. Entrar más en los terrenos de ventas de productos en especifico para expandir nuestro proyecto y lograr un mayor alcance tanto de manera
+física como virtual con nuestra pagina web.
