@@ -1,7 +1,5 @@
 # Objetivo General:
-Nuestro objetivo como estudiantes y emprendedores es adquirir conocimiento para un futuro 
-y generar una grata experiencia para nosotros mismos, nuestros clientes y para las personas 
-que nos están ayudando y guiando con nuestro proyecto.
+Realizar una culminación en este año como estudiantes y emprendedores entregando un buen proyecto de emprendimiento con una excelente experiencia de venta tanto para nosotros como para nuestros clientes. 
 
 ### Objetivos específicos:
 
@@ -10,3 +8,7 @@ que nos están ayudando y guiando con nuestro proyecto.
 2. Entregar nuestro producto como algo original y único que genere admiración e intriga hacia nuestro publico.
 
 3. Adquirir conocimiento para mejorar nuestro proyecto y así dar una mejor experiencia para nuestro publico.
+
+4. Expandir nuestra empresa en varios terrenos para la mejora de nuestro producto y una mayor gratificación para nuestros clientes.
+
+5. Lograr una culminación en nuestro proyecto este año para seguir aprendiendo y expandir nuestra empresa entregando así un proyecto único. 
