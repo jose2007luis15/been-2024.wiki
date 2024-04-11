@@ -1,4 +1,4 @@
-El proyecto BEEN va a permitir:
+### El proyecto BEEN va a permitir:
 
 1. Generar una grata y exquisita experiencia con nuestras micheladas
 de frutos naturales y con el trato que le podremos dar con nuestra pagina web 
