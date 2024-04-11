@@ -9,6 +9,6 @@ Realizar una culminación en este año como estudiantes y emprendedores entregan
 
 3. Adquirir conocimiento para mejorar nuestro proyecto y así dar una mejor experiencia para nuestro publico.
 
-4. Expandir nuestra empresa en varios terrenos para la mejora de nuestro producto y una mayor gratificación para nuestros clientes.
+4. Expandir nuestra empresa en varios terrenos para la mejora de nuestro producto y lograr una mayor gratificación para nuestros clientes.
 
 5. Lograr una culminación en nuestro proyecto este año para seguir aprendiendo y expandir nuestra empresa entregando así un proyecto único. 
