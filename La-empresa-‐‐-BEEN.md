@@ -1,9 +1,9 @@
 
  El emprendimiento: estudio de mercado.
 
-### Misión: ### La misión de la empresa es ser reconocida en Colombia y garantizar la satisfacción de nuestros clientes con sus compras y su seguridad.
+### Misión: La misión de la empresa es ser reconocida en Colombia y garantizar la satisfacción de nuestros clientes con sus compras y su seguridad.
 
-### Visión: ### Nuestra visión es ser el mejor exportador y vendedor de micheladas naturales con alcohol para mayores de 18 años en Colombia.
+### Visión: Nuestra visión es ser el mejor exportador y vendedor de micheladas naturales con alcohol para mayores de 18 años en Colombia.
 
 ## Productos y servicios:
 # Bebidas Micheladas:
