@@ -1,1 +1,3 @@
-# Requerimientos Funcionales y No Funcionales
+## Requerimientos Funcionales 
+
+## Requerimientos No Funcionales
