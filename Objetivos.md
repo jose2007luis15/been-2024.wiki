@@ -1,5 +1,5 @@
 # Objetivo General:
-Realizar una culminación en este año como estudiantes y emprendedores entregando un buen proyecto de emprendimiento con una excelente experiencia de venta tanto para nosotros como para nuestros clientes. 
+Crear una pagina web para mostrar los productos de bebidas tipo michelada del emprendimiento BEE.
 
 ### Objetivos específicos:
 
