@@ -1,4 +1,3 @@
 ### Problemática
-Dificultad para asegurar la Sostenibilidad Financiera en un Mercado Competitivo
-
-En el barrio Robledo Aures de la ciudad de Medellín se presenta un producto bastante consumido y de alta calidad, micheladas de frutas (principalmente sin alcohol para los menores de edad). Debido a la alta competencia y su fluctuación en la demanda del mercado puede poner en riesgo la capacidad de que el producto crezca y pueda consolidarse a un largo plazo, provocando que el proyecto no sea conocido. Para solucionar esto, se creara una pagina web en la cual las personas tendrán mayor conocimiento de la marca, así extendiendo su imagen.
+¿Cómo se podría reconocer las bebidas micheladas?
+En el barrio Robledo Aures de la ciudad de Medellín se presenta un producto bastante consumido y de alta calidad, micheladas de frutas (principalmente sin alcohol para los menores de edad). Debido a la alta competencia y su fluctuación en la demanda del mercado puede poner en riesgo la capacidad de que el producto no crezca y no se pueda consolidarse a un largo plazo, provocando que el negocio no sea conocido por la comunidad. Para solucionar esto, se creará una página web en la cual las personas tendrán mayor conocimiento de la marca, así extendiendo su imagen.
